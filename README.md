@@ -1,4 +1,4 @@
-# Local Data Manager (LDM)
+# [local-ledger](https://github.com/colflip/local-ledger)
 
 A pure client-side data management tool that uses the browser's File System Access API to read and write local files directly, requiring no backend service.
 

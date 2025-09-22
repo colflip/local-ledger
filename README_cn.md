@@ -1,4 +1,4 @@
-# 本地信息管理 (Local Data Manager - LDM)
+# 本地账本([local-ledger](https://github.com/colflip/local-ledger))
 
 一个纯前端的本地数据管理工具，使用浏览器 File System Access API 直接读写本地文件，无需后端服务。
 
